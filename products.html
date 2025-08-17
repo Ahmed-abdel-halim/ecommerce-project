@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Products</title>
+    <link rel="stylesheet" href="assets/CSS/products.css">
+    <link rel="stylesheet" href="assets/CSS/header-footer.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+<!--Start Header-->
+<header id="header-container">
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">MyStore</a>
+            <div class="navbar-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar-menu">
+                <li class="navbar-item">
+                    <a href="index.html" class="navbar-links">Home</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="products.html" class="navbar-links">Shop</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="about.html" class="navbar-links">About</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="contact.html" class="navbar-links">Contact</a>
+                </li>
+            </ul>
+            <div class="navbar-auth" id="auth-container">
+                <a href="login.html" class="auth-button login">Login</a>
+                <a href="register.html" class="auth-button signup">Signup</a>
+            </div>
+            <div class="navbar-cart">
+                <a href="cart.html"><i class="fas fa-shopping-cart"></i></a>
+                <span class="cart-count"></span>
+            </div>
+        </div>
+    </nav>
+</header>
+<!--End Header-->
+<!-- Products Page -->
+<section class="products-page">
+    <div class="container">
+        <div class="filter-section">
+            <h2>Products</h2>
+            <div class="filter-buttons">
+                <button class="filter-button active" data-category="all">All</button>
+                <button class="filter-button" data-category="electronics">Electronics</button>
+                <button class="filter-button" data-category="sports">Sports</button>
+                <button class="filter-button" data-category="beauty">Beauty</button>
+                <button class="filter-button" data-category="books">Books</button>
+                <button class="filter-button" data-category="clothes">Clothes</button>
+            </div>
+        </div>
+
+        <section class="products-section">
+            <div class="container">
+                <h2>Our Products</h2>
+                <div class="products-grid" id="products-grid">
+
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer" id="footer-container">
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<!-- Firebase App (Required) -->
+<script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js"></script>
+<!-- Firebase Database -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/11.1.0/firebase-app-compat.min.js" integrity="sha512-+sREIsioPWovonmPhKdOdLYSVtjTVf1egJBBXyB/F03Rr2F/ZfNMQUH2xaSGpYIQhIcCl2o48QVMbzr4VcEHfA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/11.1.0/firebase-database-compat.min.js" integrity="sha512-pXaLMpJoBhnnwjagRD7t1vCeCCYppq51TrpAwbwbIM7wjUMoO8/z7rmkRxdVhO3NnETxBD/X8UbOGS0piyHRcg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-database.js"></script>
+<script src="assets/JS/checkLogin.js"></script>
+<script src="assets/JS/includeHeaderFooter.js"></script>
+<script src="assets/JS/products.js"></script>
+<script src="assets/JS/cart.js"></script>
+<script src="assets/JS/addToWishlist.js"></script>
+
+</body>
+</html>
